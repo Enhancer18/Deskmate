@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeskMate · a pixel-pet desk companion</title>
+  <meta name="description" content="DeskMate clips onto your laptop and nudges you to drink water, stretch, sit up and focus, without picking up your phone. ESP32-S3 firmware, on-device posture vision, and a live browser simulator.">
+  <meta property="og:title" content="DeskMate · a pixel-pet desk companion">
+  <meta property="og:description" content="A desk companion that keeps you hydrated, upright and focused. Try the real firmware in your browser.">
+  <meta property="og:image" content="assets/brand/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F6EFE3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#23262B" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="DeskMate home">
+        <img src="assets/brand/pet-happy.svg" alt="" width="34" height="30"><span>DeskMate</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#simulator">Simulator</a>
+        <a href="#journey">Design</a>
+        <a href="#how">How it works</a>
+        <a class="btn btn-ghost" href="https://github.com/Enhancer18/Deskmate">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="eyebrow">ESP32-S3 · round touchscreen · on-device posture vision</p>
+          <h1>A little friend that keeps you <span class="hl">hydrated</span>, upright and focused.</h1>
+          <p class="lede">DeskMate clips onto your laptop and handles the small things — water, stretch and eye breaks, focus timers, the world clock, weather and music — so you never have to pick up your phone and lose an hour to scrolling.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#simulator">Try the real firmware</a>
+            <a class="btn btn-ghost" href="https://github.com/Enhancer18/Deskmate">View the code</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/photos/hero-crop.jpg" alt="DeskMate, a white bear-eared round device with a leaf on top, clipped to a laptop screen and showing a water-break reminder" width="900" height="900">
+          <figcaption>The real device, clipped to a laptop.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DEMO -->
+    <section class="band" id="demo" aria-labelledby="demo-h">
+      <div class="wrap two">
+        <div>
+          <h2 id="demo-h">See it in action</h2>
+          <p>A two-minute demo of the concept, the build and every mode is coming here. Meanwhile, this is the real device on a phone camera: the pet idling, then a water break.</p>
+          <p class="muted">Video link: <em>coming soon</em></p>
+        </div>
+        <img class="round-shadow" src="assets/animations/device-demo.gif" alt="Phone recording of the device: the pet on the home screen, then a water-break reminder" width="320" height="320" loading="lazy">
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="wrap why" aria-labelledby="why-h">
+      <h2 id="why-h">Why not just an app?</h2>
+      <div class="cards three">
+        <article class="card"><h3>Apps hide</h3><p>Reminders on a laptop sit behind other windows. On a phone they're one swipe from gone. DeskMate sits at eye level and is always on.</p></article>
+        <article class="card"><h3>Phones distract</h3><p>Checking the time back home, setting a timer or changing a song used to end in doomscrolling. DeskMate does all of that with no phone in your hand.</p></article>
+        <article class="card"><h3>Feelings work</h3><p>A pet that gets a little sad, then properly grumpy, when you ignore your water is much harder to dismiss than a notification.</p></article>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="band" id="features" aria-labelledby="feat-h">
+      <div class="wrap">
+        <h2 id="feat-h">Everything on a 1.28-inch circle</h2>
+        <p class="muted">Every screen is rendered by the real firmware.</p>
+        <div class="gallery">
+          <figure><img src="assets/screens/home-clear-day.png" alt="Home: 10:30, pet in a sunny meadow, 14°C" loading="lazy" width="240" height="240"><figcaption><b>Home</b>Clock, pet and live weather</figcaption></figure>
+          <figure><img src="assets/screens/world-clock.png" alt="World clock: Seattle, Hyderabad, Bangkok, Berlin, Dallas" loading="lazy" width="240" height="240"><figcaption><b>World clock</b>Know when to call home</figcaption></figure>
+          <figure><img src="assets/screens/reminder-water-1-friendly.png" alt="Water break? reminder with Later, Done and Skip" loading="lazy" width="240" height="240"><figcaption><b>Reminders</b>Spoken and shown</figcaption></figure>
+          <figure><img src="assets/screens/work-desk.png" alt="Work mode: pet typing at a desk, 0:01 session timer" loading="lazy" width="240" height="240"><figcaption><b>Work</b>Posture checks and a coffee log</figcaption></figure>
+          <figure><img src="assets/screens/lockin-menu.png" alt="Lock-In focus techniques list" loading="lazy" width="240" height="240"><figcaption><b>Lock-In</b>Pomodoro, Deep Work and more</figcaption></figure>
+          <figure><img src="assets/screens/music-playing.png" alt="Music mode with play controls, pet wearing headphones" loading="lazy" width="240" height="240"><figcaption><b>Music</b>Controls your laptop's player</figcaption></figure>
+          <figure><img src="assets/screens/chill.png" alt="Chill mode: pet on a couch, rain on the window" loading="lazy" width="240" height="240"><figcaption><b>Chill</b>Weather in the window</figcaption></figure>
+          <figure><img src="assets/screens/settings.png" alt="Settings categories" loading="lazy" width="240" height="240"><figcaption><b>Settings</b>All on the device</figcaption></figure>
+        </div>
+        <h3 class="sub">The weather, as the pet sees it</h3>
+        <div class="weather-row">
+          <img src="assets/screens/home-clear-day.png" alt="Clear day" loading="lazy" width="240" height="240">
+          <img src="assets/screens/home-partly-day.png" alt="Partly cloudy" loading="lazy" width="240" height="240">
+          <img src="assets/screens/home-fog-day.png" alt="Fog" loading="lazy" width="240" height="240">
+          <img src="assets/screens/home-rain-day.png" alt="Rain: the pet holds an umbrella" loading="lazy" width="240" height="240">
+          <img src="assets/screens/home-snow-day.png" alt="Snow: the pet wears a scarf" loading="lazy" width="240" height="240">
+          <img src="assets/screens/home-clear-night.png" alt="Clear night with the moon" loading="lazy" width="240" height="240">
+        </div>
+        <h3 class="sub">Reminders with feelings</h3>
+        <div class="weather-row escalate">
+          <figure><img src="assets/screens/reminder-water-1-friendly.png" alt="First ask" loading="lazy" width="240" height="240"><figcaption>1st ask</figcaption></figure>
+          <figure><img src="assets/screens/reminder-water-2-firm.png" alt="Second ask: Psst, still waiting for you" loading="lazy" width="240" height="240"><figcaption>45 s later</figcaption></figure>
+          <figure><img src="assets/animations/reminder-cross.gif" alt="Third ask: Water. Now! I asked three times! The pet shakes" loading="lazy" width="240" height="240"><figcaption>3rd ask</figcaption></figure>
+          <figure><img src="assets/screens/reminder-done-thanks.png" alt="Done: the pet has heart eyes and says Thanks!" loading="lazy" width="240" height="240"><figcaption>Done</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMULATOR -->
+    <section class="wrap" id="simulator" aria-labelledby="sim-h">
+      <h2 id="sim-h">Try it, right here</h2>
+      <p class="muted">This is <b>the actual DeskMate firmware</b>, compiled to WebAssembly. This page plays the part of the laptop app: it sends the time and weather, simulates the camera, and speaks reminders with your browser's voice. Tap and swipe the screen like the real thing.</p>
+      <div class="sim">
+        <div class="device" aria-label="DeskMate simulator display">
+          <svg class="sprout" viewBox="0 0 60 34" aria-hidden="true"><path d="M30 34V18" stroke="#4E9C86" stroke-width="5"/><ellipse cx="17" cy="14" rx="15" ry="9" fill="#6FB8A4" transform="rotate(-18 17 14)"/><ellipse cx="43" cy="14" rx="15" ry="9" fill="#6FB8A4" transform="rotate(18 43 14)"/></svg>
+          <div class="ear e1"></div><div class="ear e2"></div><div class="ear e3"></div><div class="ear e4"></div>
+          <div class="bezel"><canvas id="screen" width="240" height="240" role="img" aria-label="DeskMate screen. Tap to press buttons, swipe left or right to change screens."></canvas></div>
+          <p class="hint">Swipe left/right · tap buttons · tap the pet</p>
+        </div>
+        <div class="panel">
+          <fieldset>
+            <legend>Weather</legend>
+            <div class="seg" role="radiogroup" aria-label="Weather">
+              <button data-code="0" aria-pressed="false">Sun</button>
+              <button data-code="2" aria-pressed="false">Clouds</button>
+              <button data-code="45" aria-pressed="false">Fog</button>
+              <button data-code="61" aria-pressed="false">Rain</button>
+              <button data-code="71" aria-pressed="false">Snow</button>
+            </div>
+            <label class="row"><input type="checkbox" id="night"> Night</label>
+          </fieldset>
+          <fieldset>
+            <legend>Time</legend>
+            <div class="seg" role="radiogroup" aria-label="Simulation speed">
+              <button data-speed="1" aria-pressed="true">1×</button>
+              <button data-speed="10" aria-pressed="false">10×</button>
+              <button data-speed="60" aria-pressed="false">60×</button>
+            </div>
+            <div class="row gap">
+              <button class="btn btn-small" id="skip1">+1 min</button>
+              <button class="btn btn-small" id="skip3">+3 min</button>
+            </div>
+            <p class="tiny">Demo intervals: water 3 min, stretch 5, move 6, eyes 10.</p>
+          </fieldset>
+          <fieldset>
+            <legend>Laptop</legend>
+            <label class="row"><input type="checkbox" id="linked" checked> Companion app connected</label>
+            <label class="row"><input type="checkbox" id="voice"> Speak reminders</label>
+            <div class="row gap">
+              <button class="btn btn-small" id="slouch" disabled>Slouch</button>
+              <button class="btn btn-small" id="situp" disabled>Sit up</button>
+            </div>
+            <p class="tiny" id="camstate">Camera: off. Open Work mode and tap <i>Enable camera</i>.</p>
+          </fieldset>
+          <details class="log">
+            <summary>Serial log</summary>
+            <ol id="log" aria-live="off"></ol>
+          </details>
+        </div>
+      </div>
+      <noscript><p>The simulator needs JavaScript and WebAssembly.</p></noscript>
+    </section>
+
+    <!-- POSTURE -->
+    <section class="band" aria-labelledby="pose-h">
+      <div class="wrap two">
+        <div>
+          <h2 id="pose-h">Posture checks that know <em>you</em></h2>
+          <ol class="steps">
+            <li><b>Calibrate for 10 s.</b> Sit how you want to sit. The laptop finds your nose, shoulders and ears with MediaPipe Pose and saves your own baseline.</li>
+            <li><b>Watch gently.</b> Five frames a second, smoothed and scaled to your shoulder width, so distance doesn't matter.</li>
+            <li><b>Wait 45 seconds.</b> Normal movement resets the timer. Only a slouch that lasts gets a nudge, and four seconds of good posture clears it.</li>
+            <li><b>Stay local.</b> Frames never leave the laptop. The robot only hears "bad" or "ok".</li>
+          </ol>
+        </div>
+        <div class="pose-shots">
+          <img src="assets/screens/work-camera-permission.png" alt="Camera permission: Enable camera or Continue without camera" loading="lazy" width="240" height="240">
+          <img src="assets/screens/work-calibrating.png" alt="Calibrating: Sit up tall" loading="lazy" width="240" height="240">
+          <img src="assets/screens/work-posture-reset.png" alt="Posture reset reminder" loading="lazy" width="240" height="240">
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="wrap" id="journey" aria-labelledby="journey-h">
+      <h2 id="journey-h">From cardboard to clip-on</h2>
+      <div class="cards three journey">
+        <figure class="card"><img src="assets/photos/lofi-cardboard.jpg" alt="Cardboard and tape prototype with a drawn smiling face" loading="lazy"><figcaption><b>Low-fi</b>Cardboard and tape to test size and the idea of a face on a laptop. Screens storyboarded on sticky notes.</figcaption></figure>
+        <figure class="card"><img src="assets/photos/prints-housing.jpg" alt="Yellow PLA test prints of the housing with a hinged clip" loading="lazy"><figcaption><b>Mid-fi</b>Yellow test prints to tune the shell, the display fit and the hinged laptop clip.</figcaption></figure>
+        <figure class="card"><img src="assets/photos/water-break.jpg" alt="Final white enclosure on a laptop, showing Water break?" loading="lazy"><figcaption><b>High-fi</b>Printed on a Bambu Lab P2S and X1 Carbon, with the full firmware and companion app.</figcaption></figure>
+      </div>
+      <div class="cards two-col">
+        <figure class="card"><img src="assets/photos/electronics.jpg" alt="XIAO ESP32-S3 and the Round Display seated in a yellow test housing" loading="lazy"><figcaption>XIAO ESP32-S3 on the Seeed Round Display, in a test housing.</figcaption></figure>
+        <figure class="card"><img src="assets/photos/prints-rim-iterations.jpg" alt="Five rim-ring test prints" loading="lazy"><figcaption>Rim-ring tolerance iterations for a snug display fit.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="band" id="how" aria-labelledby="how-h">
+      <div class="wrap">
+        <h2 id="how-h">How it works</h2>
+        <div class="arch">
+          <div class="node">
+            <h3>Laptop · companion app</h3>
+            <ul><li>Webcam → pose → posture engine</li><li>Neural voice</li><li>Weather (Open-Meteo)</li><li>Media session (Spotify …)</li><li>Clock and time zone</li></ul>
+          </div>
+          <div class="wire" aria-hidden="true">
+            <span>EPOCH · W · PS · MUS →</span>
+            <b>USB-C · 115200 baud</b>
+            <span>← EVT:say · mode · ack · media</span>
+          </div>
+          <div class="node">
+            <h3>DeskMate · ESP32-S3</h3>
+            <ul><li>Pixel-pet UI at 20 fps</li><li>Reminder and focus scheduler</li><li>Touch: taps and swipes</li><li>World clock with DST</li><li>Settings in flash</li></ul>
+          </div>
+        </div>
+        <p class="muted center">The robot keeps its timers running even if the laptop app stops. <a href="https://github.com/Enhancer18/Deskmate/blob/main/docs/ARCHITECTURE.md">Read the architecture →</a></p>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="wrap privacy" aria-labelledby="priv-h">
+      <h2 id="priv-h">Private by design</h2>
+      <div class="cards three">
+        <article class="card"><h3>Off by default</h3><p>The camera only turns on in Work mode, after you allow it on the device itself.</p></article>
+        <article class="card"><h3>Nothing saved</h3><p>Frames are analysed in memory on your laptop. No images are stored or uploaded.</p></article>
+        <article class="card"><h3>Always released</h3><p>Leave Work mode, pause, or unplug, and the camera light goes off.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div><img src="assets/brand/pet-happy.svg" alt="" width="28" height="25"> <b>DeskMate</b> by Arpana · TECHIN 511, UW Global Innovation Exchange, 2026</div>
+      <div><a href="https://github.com/Enhancer18/Deskmate">GitHub</a> · <a href="https://github.com/Enhancer18/Deskmate/blob/main/docs/PRIVACY.md">Privacy</a> · <a href="https://github.com/Enhancer18/Deskmate/blob/main/LICENSE">MIT License</a></div>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

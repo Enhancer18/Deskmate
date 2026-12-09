@@ -1,46 +1,54 @@
-# Hardware notes
+# Hardware
 
 ## Parts
 
-| Qty | Part | Notes |
-|---|---|---|
-| 1 | Seeed Studio XIAO ESP32-S3 | Must have PSRAM (the sketch draws to a 240×240 off-screen canvas). |
-| 1 | Seeed Studio Round Display for XIAO | GC9A01 1.28" 240×240 IPS + capacitive touch. The XIAO plugs straight into its header. |
-| 1 | USB-C data cable | To the laptop. |
-| — | PLA filament | For the enclosure (white for the final, any colour for test prints). |
+See the [bill of materials](BOM.md).
 
-No soldering or extra wiring: the XIAO sits on the Round Display's socket.
+## Pin map (as used by the firmware)
 
-## Pin map (as used in the firmware)
+The XIAO sits on the Round Display's header, so these are fixed by the display board:
 
-| Function | XIAO ESP32-S3 GPIO | Where in code |
+| Function | XIAO ESP32-S3 GPIO | In code |
 |---|---|---|
 | Display DC | 4 | `Arduino_ESP32SPI(4, 2, 7, 9, …)` |
 | Display CS | 2 | |
 | SPI SCK | 7 | |
 | SPI MOSI | 9 | |
-| Backlight (PWM) | 43 | `BACKLIGHT` |
-| Touch I²C address | `0x2E` | `TOUCH_ADDR` |
-| Touch interrupt | 44 | `TOUCH_INT` |
-| I²C SDA/SCL | board defaults | `Wire.begin()` |
+| Backlight (PWM, 5 kHz, 8-bit) | 43 | `BACKLIGHT` |
+| Touch controller | I²C `0x2E` | `TOUCH_ADDR` |
+| Touch interrupt (active low) | 44 | `TOUCH_INT` |
+| I²C SDA / SCL | board defaults, 400 kHz | `Wire.begin(); Wire.setClock(400000)` |
 
-If touches land mirrored on your display revision, flip `TOUCH_FLIP_X` / `TOUCH_FLIP_Y` at the top of the sketch.
+If touches land mirrored on your display revision, set `TOUCH_FLIP_X` / `TOUCH_FLIP_Y` to `1` at the top of the sketch.
 
-## Arduino IDE settings
+## Arduino settings
 
 | Setting | Value |
 |---|---|
-| Board package | esp32 by Espressif (2.x and 3.x are both handled — see `ESP_ARDUINO_VERSION_MAJOR` in the sketch) |
+| Board package | **esp32 by Espressif Systems**. Core 2.x and 3.x are both handled (the backlight code switches on `ESP_ARDUINO_VERSION_MAJOR`). |
 | Board | `XIAO_ESP32S3` |
-| PSRAM | **OPI PSRAM** (without it the canvas fails and the serial log says so) |
-| Library | GFX Library for Arduino (`Arduino_GFX_Library.h`) |
-
-> Why Arduino_GFX and not TFT_eSPI? TFT_eSPI crashed in `tft.init()` on the newer ESP32 core during development; Arduino_GFX worked first time with a canvas for flicker-free redraws.
+| PSRAM | **OPI PSRAM** (required; without it `gfx->begin()` fails and the serial log says so) |
+| Library | **GFX Library for Arduino** (`Arduino_GFX_Library.h`) |
 
 ## Fonts
 
-`dm_fonts.h` holds 1-bit bitmap fonts (11, 13, 16 px text and 26 / 40 px tabular digits for clocks and timers) generated from Liberation Sans. Only ASCII is included, which is why the companion app strips accents from song titles before sending them.
+`dm_fonts.h` holds 1-bit bitmap fonts generated from Liberation Sans:
+- 11, 13 and 16 px text
+- 26 and 40 px tabular digits for clocks and timers (digits and `:` only)
+
+Only ASCII is included, so the companion app strips accents from song titles before sending them.
+
+## Assembly
+
+1. Plug the XIAO ESP32-S3 into the Round Display's header (USB-C facing the edge).
+2. Flash the firmware *before* closing the enclosure (see the [README](../README.md#build-your-own)). You should see the pet.
+3. Seat the display in the front housing with the rim ring, keeping the USB-C port aligned with the side opening.
+4. Attach the back plate. Fit the clip with the hinge pin.
+5. Add the sprout on top.
+6. Clip DeskMate over the top edge of the laptop lid, plug in USB-C, and start the companion app.
+
+> Step details depend on the final enclosure files. Update this list if your parts go together differently.
 
 ## Enclosure
 
-See [`hardware/enclosure`](../hardware/enclosure/README.md).
+See [hardware/enclosure](../hardware/enclosure).

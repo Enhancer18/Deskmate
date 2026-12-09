@@ -23,3 +23,7 @@ Thumbs.db
 # Large media: host the demo video on YouTube or a GitHub Release instead
 *.mp4
 *.mov
+
+# Built artifacts (CI rebuilds them)
+simulator/web/deskmate.wasm
+_site/

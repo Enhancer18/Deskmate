@@ -1,195 +1,301 @@
 <p align="center">
-  <img src="docs/images/banner.jpg" alt="DESKMATE: a tiny desk companion that looks after you" width="100%">
-</p>
-
-<h1 align="center">DESKMATE</h1>
-
-<p align="center">
-  <b>A pixel-pet desk companion that clips onto your laptop and nudges you to drink water, stretch, sit up straight and focus — without picking up your phone.</b>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-dark.jpg">
+    <img src="assets/brand/banner-light.jpg" alt="DeskMate: a pixel-pet desk companion clipped onto a laptop, next to two of its screens" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img alt="ESP32-S3" src="https://img.shields.io/badge/ESP32--S3-XIAO-E7352C?logo=espressif&logoColor=white">
-  <img alt="Arduino" src="https://img.shields.io/badge/firmware-Arduino-00878F?logo=arduino&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/companion-Python%203.10%2B-3776AB?logo=python&logoColor=white">
-  <img alt="MediaPipe" src="https://img.shields.io/badge/posture-MediaPipe-0097A7">
-  <img alt="Privacy" src="https://img.shields.io/badge/camera-local%20only-3E8E7E">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-lightgrey">
+  <a href="https://github.com/Enhancer18/Deskmate/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Enhancer18/Deskmate/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/Enhancer18/Deskmate/actions/workflows/pages.yml"><img alt="Website" src="https://github.com/Enhancer18/Deskmate/actions/workflows/pages.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/Enhancer18/Deskmate"></a>
+  <br>
+  <img alt="ESP32-S3" src="https://img.shields.io/badge/ESP32--S3-XIAO-2F5D50">
+  <img alt="Arduino" src="https://img.shields.io/badge/firmware-Arduino%20C%2B%2B-2F5D50">
+  <img alt="Python" src="https://img.shields.io/badge/companion-Python%203.10%2B-2F5D50">
+  <img alt="MediaPipe" src="https://img.shields.io/badge/vision-MediaPipe%20Pose-2F5D50">
 </p>
 
 <p align="center">
-  <img src="docs/images/demo.gif" alt="DESKMATE home screen and water reminder" width="300">
+  <b>A pixel-pet desk companion that clips onto your laptop and nudges you to drink water, stretch, sit up and focus, so you never have to reach for your phone.</b>
 </p>
 
-> 🎬 **Demo video (2 min):** _add your link here_ — see [Adding the demo video](#adding-the-demo-video).
->
-> Final project for **TECHIN 511 · University of Washington Global Innovation Exchange (GIX) · Autumn 2026**.
+<p align="center">
+  <a href="https://enhancer18.github.io/Deskmate/"><b>Website & live simulator</b></a> ·
+  <a href="#demo">Demo</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#build-your-own">Build your own</a> ·
+  <a href="docs/ARCHITECTURE.md">Docs</a>
+</p>
 
 ---
 
-## Why DESKMATE?
+## Contents
 
-As a grad student I lose hours at my desk and forget to drink water, stretch, or sit up straight. Phone notifications are easy to swipe away — and every time I picked up my phone to set a timer, check the time back home, or change a song, I'd end up doomscrolling.
+1. [Demo](#demo)
+2. [Why DeskMate](#why-deskmate)
+3. [Features](#features)
+4. [The pet](#the-pet)
+5. [Posture intelligence](#posture-intelligence)
+6. [How it works](#how-it-works)
+7. [Hardware](#hardware)
+8. [Design decisions](#design-decisions)
+9. [Prototype evolution](#prototype-evolution)
+10. [Build your own](#build-your-own)
+11. [Testing](#testing)
+12. [Privacy](#privacy)
+13. [Limitations & roadmap](#limitations--roadmap)
+14. [Credits](#credits)
 
-**Why isn't this just an app?** Apps hide behind other windows. DESKMATE sits at eye level on top of the laptop screen, always on, and does those small things — timers, world clock, weather, music — with no phone in my hand. A little pet looking right at you is much harder to ignore than a banner notification.
+## Demo
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/photos/hero-crop.jpg" alt="The finished DeskMate clipped to the top of a laptop screen, showing a water-break reminder"></td>
+    <td width="50%" align="center">
+      <img src="assets/animations/device-demo.gif" alt="Real device: the pet on the home screen, then a water-break reminder" width="300"><br>
+      <sub>Real device, filmed on a phone.</sub>
+    </td>
+  </tr>
+</table>
+
+**Demo video (2 min):** _link coming soon_ · **[Try the firmware in your browser →](https://enhancer18.github.io/Deskmate/#simulator)**
+
+## Why DeskMate
+
+As a grad student I lose hours at my desk and forget to drink water, stretch, or sit up straight. Phone notifications are easy to swipe away, and every time I picked up my phone to set a timer, check the time back home, or change a song, I'd end up doomscrolling.
+
+**Why isn't this just an app?** Apps hide behind other windows. DeskMate sits at eye level on top of the screen, always on, and handles those small tasks (timers, world clock, weather, music) without a phone in your hand. A little pet looking right at you is much harder to ignore than a banner notification.
 
 ## Features
 
-| | Feature | What it does |
-|---|---|---|
-| 🌤️ | **Home + live weather** | Pixel pet in a scene that changes with the real weather (sun, clouds, rain with an umbrella, snow with a scarf, fog, night). Useful in rooms without windows. |
-| 🌍 | **World clock** | One swipe shows Seattle, Hyderabad, Bangkok, Berlin and Dallas, with day/night icons and ±1 day markers — see when to call family and friends. |
-| 💧 | **Reminders with feelings** | Water, stretch, move and eye breaks. Each is spoken *and* shown. Ignore one and the pet goes from friendly → "Psst, still waiting" → grumpy ("I asked three times!"). **Done / Later / Skip** on the touchscreen. Water reaches you in every mode. |
-| 🧍 | **Posture check (Work mode)** | The laptop webcam calibrates to *your* posture for 10 s, then flags slouching, leaning in, tilting or leaning sideways only when it lasts 45 s. |
-| 💻 | **Work mode** | Pet types at a tiny desk; session timer, pause, coffee logger with an afternoon cut-off. |
-| 🎯 | **Lock-in focus timers** | Pomodoro (25/5), Deep Work (50/10), Extended Focus (90/20), 52/17, Flowtime, Quick Start and Custom. Reminders shrink to a small banner during focus, and it asks "Leave this session?" before you quit. |
-| 🎧 | **Music mode** | Shows what's playing (Spotify, YouTube Music… via the Windows media session) with prev / play-pause / next. The pet wears headphones and bops to the beat. |
-| 🛋️ | **Chill mode** | The pet lounges on a couch with a window that shows the live weather. |
-| ⚙️ | **Settings on-device** | Brightness, 24-h clock, quotes, reduce motion, reminder intervals (Demo / Everyday presets), coffee cut-off, Do Not Disturb, camera permission, sound & voice. Saved to flash. |
+Every screen below was rendered by the **real firmware**, compiled unmodified for a desktop (see [Testing](#testing)).
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screens/home-clear-day.png" width="150" alt="Home screen: clock, pet and temperature on a sunny day"><br><b>Home</b><br><sub>Clock, pet, live weather</sub></td>
+    <td align="center"><img src="assets/screens/world-clock.png" width="150" alt="World clock with five cities"><br><b>World clock</b><br><sub>One swipe away</sub></td>
+    <td align="center"><img src="assets/screens/modes.png" width="150" alt="Mode picker: Work, Music, Chill, Lock-In"><br><b>Modes</b><br><sub>Work · Music · Chill · Lock-In</sub></td>
+    <td align="center"><img src="assets/screens/reminder-water-1-friendly.png" width="150" alt="Water break reminder with Later, Done and Skip"><br><b>Reminders</b><br><sub>Spoken and shown</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screens/work-desk.png" width="150" alt="Work mode: pet typing at a desk with a session timer"><br><b>Work</b><br><sub>Session timer, coffee log</sub></td>
+    <td align="center"><img src="assets/screens/lockin-menu.png" width="150" alt="Lock-In menu listing Pomodoro, Deep Work and Extended Focus"><br><b>Lock-In</b><br><sub>7 focus techniques</sub></td>
+    <td align="center"><img src="assets/screens/music-playing.png" width="150" alt="Music mode showing the current track with media controls"><br><b>Music</b><br><sub>Controls your laptop player</sub></td>
+    <td align="center"><img src="assets/screens/chill.png" width="150" alt="Chill mode: pet on a couch, rain in the window"><br><b>Chill</b><br><sub>Weather in the window</sub></td>
+  </tr>
+</table>
+
+| | What it does |
+|---|---|
+| **Live weather** | The home scene follows real weather: sun, partly cloudy, overcast, fog, rain (the pet holds an umbrella), snow (it wears a scarf), and night. Useful in rooms without windows. |
+| **World clock** | Seattle, Hyderabad, Bangkok, Berlin and Dallas, with day/night icons and ±1 day markers. Daylight saving is computed on the robot. |
+| **Reminders** | Water, stretch, move, eye breaks (20-second guided countdown), sit too long, coffee after a cut-off hour, and posture. **Done / Later / Skip** on the touchscreen. Water reaches you in every mode. |
+| **Lock-In** | Pomodoro 25/5 (long break after 4 rounds), Deep Work 50/10, Extended Focus 90/20, 52/17, Flowtime, a 5-minute Quick Start, and Custom. During focus, reminders shrink to a small banner, and leaving asks first. |
+| **Music** | Shows what's playing in the laptop's media session (e.g. Spotify) with previous / play-pause / next. It never launches a player itself. |
+| **Settings** | Brightness, 24-hour clock, quotes, reduce motion, reminder intervals with Demo and Everyday presets, coffee cut-off, Do Not Disturb, camera permission, sound. Saved to flash. |
+
+## The pet
+
+The pet is drawn cell by cell in code (no image files), so it can react to everything:
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/animations/home-idle.gif" width="150" alt="Pet idling: blinking and breathing"><br><sub>Blinks, breathes, hops</sub></td>
+    <td align="center"><img src="assets/animations/home-rain.gif" width="150" alt="Pet holding an umbrella in the rain"><br><sub>Umbrella in the rain</sub></td>
+    <td align="center"><img src="assets/animations/music-bop.gif" width="150" alt="Pet with headphones bopping to music"><br><sub>Bops to music</sub></td>
+    <td align="center"><img src="assets/animations/work-typing.gif" width="150" alt="Pet typing at a desk"><br><sub>Types while you work</sub></td>
+  </tr>
+</table>
+
+**Reminders with feelings.** If a reminder goes unanswered, it's asked again every 45 seconds, getting firmer each time. The voice gets a little faster and sharper on the third ask. After that the reminder counts as missed and comes back later. Tapping **Done** resets it to friendly.
 
 <p align="center">
-  <img src="docs/images/screens.jpg" alt="DESKMATE screens: home, world clock, modes, reminders, posture, work, lock-in, music, chill" width="100%">
+  <img src="assets/screens/reminder-water-1-friendly.png" width="160" alt="First ask: Water break? A few sips keep you going.">
+  <img src="assets/screens/reminder-water-2-firm.png" width="160" alt="Second ask: Psst, still waiting for you.">
+  <img src="assets/animations/reminder-cross.gif" width="160" alt="Third ask: Water. Now! I asked three times! with a shaking, cross pet">
+  <img src="assets/screens/reminder-done-thanks.png" width="160" alt="After Done: the pet has heart eyes and says Thanks!">
 </p>
+
+Tap the pet and it hops. Touch the home screen and its eyes follow your finger.
+
+## Posture intelligence
+
+In **Work mode**, and only after you tap **Enable camera** on the robot, the laptop webcam checks your posture against **your own** baseline, not a generic "correct" pose.
+
+<p align="center">
+  <img src="assets/screens/work-camera-permission.png" width="150" alt="Camera permission screen">
+  <img src="assets/screens/work-calibrating.png" width="150" alt="Calibration: Sit up tall, progress bar">
+  <img src="assets/screens/work-calibrated.png" width="150" alt="Calibration done: All set!">
+  <img src="assets/screens/work-posture-reset.png" width="150" alt="Posture reset reminder">
+</p>
+
+1. **Calibrate (10 s).** Sit the way you *want* to sit. MediaPipe Pose finds your nose, shoulders and ears. The app stores the median of each measurement, normalised by your shoulder width, so it works at any distance.
+2. **Measure (5 fps).** For each frame it computes head height above the shoulders, shoulder width (leaning in), shoulder tilt, sideways lean and head tilt, then smooths them with an exponential filter.
+3. **Filter time, not frames.** A deviation must last **45 s** before the robot hears about it. Sudden movement restarts the timer, **4 s** of good posture clears it, and repeat alerts are capped at one a minute. Leaving the desk for 6 s pauses checks. If the camera itself moves, calibration restarts.
+4. **Tell the robot, not the cloud.** Only short words such as `PS:bad` and `PS:ok` cross the USB cable. The robot decides when to show the "Posture reset" reminder.
+
+Details and thresholds: [docs/ARCHITECTURE.md#posture-engine](docs/ARCHITECTURE.md#posture-engine).
 
 ## How it works
 
-The **laptop is the brain** and **DESKMATE is the face**. They talk over the USB-C cable with simple text lines (115200 baud).
-
-<p align="center">
-  <img src="docs/images/architecture.png" alt="Architecture: laptop companion app ↔ USB-C ↔ DESKMATE" width="520">
-</p>
+DeskMate is two programs talking over the USB-C cable: the **robot is the face**, the **laptop is the brain**.
 
 ```mermaid
 flowchart LR
-  subgraph Laptop["💻 Laptop · companion/deskmate.py"]
-    CAM[Webcam → MediaPipe pose<br/>posture engine] 
-    VOICE[Neural voice<br/>edge-tts · Ana]
-    WX[Open-Meteo<br/>weather + geocoding]
-    MEDIA[Windows media session<br/>Spotify / YouTube Music]
-    CLOCK[Clock + timezone sync]
+  subgraph L["Laptop · companion/deskmate.py"]
+    direction TB
+    CAM["Webcam → pose → posture engine"]
+    TTS["Neural voice (edge-tts)"]
+    WX["Weather (Open-Meteo)"]
+    MED["Windows media session"]
+    CLK["Clock + time zone"]
   end
-  subgraph Robot["🐻 DESKMATE · firmware/DESKMATE"]
-    UI[Pixel-pet UI<br/>240×240 round touchscreen]
-    REM[Reminder + focus<br/>scheduler]
-    TOUCH[Touch: taps & swipes]
+  subgraph R["DeskMate · firmware/DESKMATE"]
+    direction TB
+    UI["Pixel-pet UI · 240×240 canvas"]
+    SCH["Reminder + focus scheduler"]
+    TCH["Touch: taps & swipes"]
   end
-  CAM -- "PS:bad / PS:ok / CAL:%" --> UI
-  WX -- "W:temp,code,…" --> UI
-  CLOCK -- "EPOCH / TZ" --> UI
-  MEDIA -- "MUS / MT" --> UI
-  REM -- "EVT:say:…" --> VOICE
-  TOUCH -- "EVT:ack / snooze / mode / media" --> Laptop
+  CAM -- "CAL / PS" --> UI
+  WX -- "W:" --> UI
+  CLK -- "EPOCH / TZ" --> UI
+  MED -- "MUS / MT" --> UI
+  SCH -- "EVT:say" --> TTS
+  TCH -- "EVT:mode / media / cam / ack" --> L
 ```
 
-- **Firmware** (`firmware/DESKMATE/DESKMATE.ino`) owns the UI, the pet animations, every reminder timer and the focus sessions. It keeps working on its own if the laptop app isn't running (serial writes never block the screen).
-- **Companion** (`companion/deskmate.py`) does what the ESP32 can't: camera + pose estimation, neural voice, weather, and media control. It reconnects automatically if the robot is unplugged.
-- Full message list: **[docs/PROTOCOL.md](docs/PROTOCOL.md)**.
+| | Firmware (ESP32-S3) | Companion (laptop) |
+|---|---|---|
+| Owns | UI and animation (20 fps), every reminder timer, focus sessions, settings, the world clock | Camera and pose, posture engine, voice, weather, music control, time sync |
+| Works alone? | Yes: reminders and timers keep running. The clock and weather wait for the laptop. | Waits for the robot, reconnects automatically |
+| Talks with | Newline-separated text at 115200 baud; writes never block the screen | Same; it re-syncs the clock every ~10 min and sends a heartbeat every 2 s |
+
+- Full message reference: [docs/PROTOCOL.md](docs/PROTOCOL.md)
+- Architecture, scheduling, camera lifecycle and reconnection: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 ## Hardware
 
-| Part | Notes |
+| | |
 |---|---|
-| [Seeed Studio XIAO ESP32-S3](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) | Needs **OPI PSRAM** enabled (full-screen canvas). |
-| [Seeed Studio Round Display for XIAO](https://wiki.seeedstudio.com/get_started_with_round_display/) | 1.28" 240×240 GC9A01 + capacitive touch (I²C `0x2E`). |
-| USB-C cable | Power + data to the laptop. The port is left open on the side of the shell. |
-| 3D-printed enclosure | Bear-eared front housing, back plate with hinged laptop clip, rim rings, hinge pin. See [hardware/enclosure](hardware/enclosure). |
-| A laptop with a webcam | Windows for voice + music control; posture works wherever OpenCV/MediaPipe run. |
+| Microcontroller | Seeed Studio XIAO ESP32-S3 (dual-core, 8 MB PSRAM in OPI mode, USB-C) |
+| Display | Seeed Studio Round Display for XIAO: 1.28″ 240×240 GC9A01, capacitive touch on I²C `0x2E` |
+| Enclosure | 3D-printed on a Bambu Lab P2S and X1 Carbon: bear-eared front housing, rim ring, back plate with hinged laptop clip, hinge pin, sprout topper |
+| Host | Any laptop with a webcam. Voice and music control currently need Windows. |
 
-Pin map and build notes: **[docs/HARDWARE.md](docs/HARDWARE.md)**.
+<p align="center"><b>Exploded view:</b> <i>coming soon, rendered from the enclosure STL files</i></p>
 
-## Getting started
+Full parts list in [docs/BOM.md](docs/BOM.md) · pin map and assembly in [docs/HARDWARE.md](docs/HARDWARE.md) · print files in [hardware/enclosure](hardware/enclosure).
 
-### 1 · Flash the firmware
+## Design decisions
 
-1. Install the **esp32 by Espressif** board package (2.x or 3.x both work) and the **GFX Library for Arduino** library.
-2. Open `firmware/DESKMATE/DESKMATE.ino` (keep `dm_fonts.h` in the same folder).
-3. **Tools → Board:** `XIAO_ESP32S3` · **Tools → PSRAM:** `OPI PSRAM`.
-4. Upload. You should see the pet, a `--:--` clock and "Weather unavailable" until the laptop app connects.
+| Decision | Why | Trade-off |
+|---|---|---|
+| **The laptop does vision and voice; the ESP32 does the UI** | Pose estimation and neural voice need far more compute than a microcontroller has, and the laptop already has a camera and speakers. | DeskMate needs the companion app for posture, voice, weather and music. |
+| **Reminders live on the robot** | Timers keep running if the app crashes or the laptop sleeps, and the UI never waits on USB. | Reminder state resets when the robot reboots. |
+| **Personal posture baseline, 45-second hold** | People sit differently. Comparing you to *you* and ignoring short movements cuts false alarms. | A slouch takes ~45 s to be flagged, which is intentional. |
+| **Camera only in Work mode, opt-in on the device** | The permission lives on the thing you're looking at, and the camera turns off the moment you leave. | You can't get posture checks in other modes. |
+| **Pixel pet, not a notification** | Emotion (friendly → cross) creates gentle accountability that banners lack. | Needs restraint: focus mode uses a small banner instead. |
+| **Arduino_GFX + full-screen canvas in PSRAM** | Flicker-free redraws at 20 fps. TFT_eSPI crashed during `init()` on the newer ESP32 core. | Needs a board with PSRAM (OPI). |
+| **Bitmap fonts generated from Liberation Sans** | Crisp text at small sizes, with tabular digits so timers don't jitter. | ASCII only. The laptop strips accents from song titles. |
 
-### 2 · Run the companion app
-
-```bash
-cd companion
-python -m venv .venv && .venv\Scripts\activate      # macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-python deskmate.py --port COM3 --city "Seattle"     # or --port AUTO to find the ESP32 by itself
-```
-
-Useful flags:
-
-| Flag | |
-|---|---|
-| `--port COM3` / `--port AUTO` | Serial port of the robot (AUTO looks for Espressif's USB ID). |
-| `--city "Hyderabad"` | Weather location (any city name, looked up via Open-Meteo). |
-| `--music-test` | Checks the music connection and exits. |
-
-More settings (camera index, voice, posture sensitivity, preview window) are at the top of `deskmate.py`.
-
-## Privacy
-
-- The camera is **only on in Work mode**, after you tap **Enable camera** on the robot, and never while paused.
-- Leave Work mode, press **Pause**, or unplug the robot and the camera is released immediately.
-- Video is processed **on the laptop**, frame by frame. Nothing is recorded, stored or uploaded. Only short status words (`PS:bad`, `PS:ok`…) go to the robot.
-- Phone-use detection is experimental and **off by default**.
-
-## Build journey — low-fi → mid-fi → high-fi
+## Prototype evolution
 
 | Low-fi | Mid-fi | High-fi |
 |---|---|---|
-| <img src="docs/images/lofi-cardboard.jpg" width="260"> | <img src="docs/images/prints-housing.jpg" width="260"> | <img src="docs/images/hero.jpg" width="260"> |
-| Cardboard + tape to test size and the "face on a laptop" idea. | Yellow test prints to tune the shell, clip and hinge. | Final white shell with leaf sprout, clipped on the laptop. |
+| <img src="assets/photos/lofi-cardboard.jpg" width="250" alt="Cardboard and tape prototype with a drawn smiling face"> | <img src="assets/photos/prints-housing.jpg" width="250" alt="Yellow PLA test prints of the bear-eared housing with the hinged clip"> | <img src="assets/photos/hero.jpg" width="250" alt="Final white enclosure with leaf sprout, clipped to a laptop"> |
+| Cardboard and tape to test size and the "face on a laptop" idea. Interactions storyboarded on sticky notes. | Yellow test prints to tune the shell, the display fit (several rim-ring tolerances) and the hinged clip. | Final white print with a sprout topper, clipped over the laptop lid. |
+
+**What changed along the way**
+- **Face → pet.** The first UI concept was a pair of expressive glowing eyes. It became a Tamagotchi-style pixel pet that can *act out* each reminder (sipping water, stretching, marching, resting its eyes).
+- **Display driver.** TFT_eSPI crashed during initialisation, so the display was moved to Arduino_GFX with an off-screen canvas.
+- **Questions from critiques.** Class critiques kept asking *"Why isn't this just an app?"* and *"Is this a real problem?"*. The answers shaped the product: at-a-glance tools (world clock, weather, music, timers) so you don't pick up your phone, and the escalating pet for accountability.
+
+More in [docs/DESIGN_PROCESS.md](docs/DESIGN_PROCESS.md).
 
 <details>
-<summary>More build photos</summary>
+<summary>Build photos</summary>
 
 | | |
 |---|---|
-| <img src="docs/images/electronics.jpg" width="380"> | <img src="docs/images/prints-rim-iterations.jpg" width="380"> |
-| XIAO ESP32-S3 + Round Display seated in a test housing | Rim ring iterations for a snug display fit |
-| <img src="docs/images/prints-backplates.jpg" width="380"> | <img src="docs/images/cad-and-print.jpg" width="380"> |
-| Back plates with the hinged laptop clip | Printed part next to the CAD model |
-| <img src="docs/images/at-home.jpg" width="380"> | <img src="docs/images/water-break.jpg" width="380"> |
-| At home, night scene | Water break in the wild |
+| <img src="assets/photos/electronics.jpg" width="380" alt="XIAO ESP32-S3 on the Round Display, seated in a yellow test housing"> | <img src="assets/photos/prints-rim-iterations.jpg" width="380" alt="Five rim-ring test prints next to two back plates"> |
+| Electronics in a test housing | Rim-ring tolerance iterations |
+| <img src="assets/photos/prints-backplates.jpg" width="380" alt="Two back plates with hinged laptop clips"> | <img src="assets/photos/cad-and-print.jpg" width="380" alt="Finished enclosure held next to its CAD model on screen"> |
+| Back plates with hinged clips | Print vs. CAD |
 
 </details>
 
-## Repository layout
+## Build your own
 
-```
-deskmate/
-├── firmware/DESKMATE/      Arduino sketch (UI, pet, reminders, focus timers) + bitmap fonts
-├── companion/              Python laptop app (camera, voice, weather, music) + requirements
-├── hardware/enclosure/     3D-printable enclosure files
-├── docs/                   Protocol, hardware notes, images
-└── tests/                  Unit tests for the posture engine and helpers
-```
+**1 · Print the enclosure:** files and notes in [hardware/enclosure](hardware/enclosure).
 
-## Development
+**2 · Flash the firmware** (Arduino IDE 2)
+1. Boards Manager: install **esp32 by Espressif Systems** (2.x and 3.x both work). Library Manager: install **GFX Library for Arduino**.
+2. Open `firmware/DESKMATE/DESKMATE.ino`. Keep `dm_fonts.h` next to it.
+3. **Tools → Board → XIAO_ESP32S3**, **Tools → PSRAM → OPI PSRAM**, then Upload.
+
+**3 · Run the companion app**
+```bash
+cd companion
+python -m venv .venv
+.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python deskmate.py --port AUTO --city "Seattle"
+```
+`--port COM3` picks a port explicitly. `--music-test` checks music control and exits. Other settings (camera index, voice, posture sensitivity) are at the top of [`deskmate.py`](companion/deskmate.py).
+
+Stuck? See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
+
+## Testing
+
+The firmware is tested **without hardware**. [`simulator/`](simulator) compiles the unmodified `DESKMATE.ino` against a small shim for the display, touch controller, serial port, flash storage and clock. One build is a native library for tests and screenshots; the other is a WebAssembly module that powers the [browser simulator](https://enhancer18.github.io/Deskmate/#simulator).
 
 ```bash
 pip install -r requirements-dev.txt
+make -C simulator native
 pytest
 ```
 
-The posture engine is pure logic (it takes metric dicts, returns protocol lines), so it is tested without a camera or robot. GitHub Actions runs the tests and compiles the firmware on every push.
+| Suite | Checks |
+|---|---|
+| `tests/test_companion.py` | Posture engine: calibration, sustained slouch → one alert → recovery, short slouches ignored, away/back, deviation types, landmark maths, text cleaning, music messages, time zones |
+| `tests/test_firmware_sim.py` | Real firmware: boot handshake, water reminder timing and 3-step escalation → missed, Done resets the tone, focus sessions use a banner, camera only on request in Work mode and released on exit, robot runs reminders without a laptop, world-clock DST rules matched against the IANA time zone database in ~3-hour steps across 2026 |
+| CI | Runs all of the above, builds the WebAssembly simulator, and compiles the firmware for the XIAO ESP32-S3 |
 
-## Adding the demo video
+More in [docs/TESTING.md](docs/TESTING.md).
 
-GitHub can't stream a large file from the repo itself. Either upload `DESKMATE - Final Project Video.mp4` to YouTube/Vimeo and paste the link at the top, **or** edit this README on github.com and drag the `.mp4` into the editor — GitHub hosts it and embeds a player.
+## Privacy
 
-## Roadmap
+- The camera is **off by default**. It turns on only in Work mode, after you allow it on the robot, and never while paused.
+- Leave Work mode, press Pause, or unplug the robot, and the camera is released. If the robot goes silent for 15 s, the laptop releases it too.
+- Frames are analysed **in memory on the laptop** and never saved or uploaded. Only short status words go to the robot.
+- Network use: weather and city lookup (Open-Meteo), and the neural voice (Microsoft Edge TTS, which falls back to the offline Windows voice). The pose model is downloaded once from Google's MediaPipe storage.
 
+Full details: [docs/PRIVACY.md](docs/PRIVACY.md).
+
+## Limitations & roadmap
+
+**Known limitations** (verified in code)
+- Voice and music control use Windows APIs. On other systems the app runs, but those features fall back or turn off.
+- Reminder timers aren't saved, so they restart when the robot reboots. Focus statistics are saved.
+- World-clock cities are compiled into the firmware.
+- Before the first time sync, the clock shows only `:` because the clock font contains digits and a colon only.
+- The *Auto-start breaks* setting is stored but not yet used: breaks always start 10 s after a focus round ends.
+- Phone-use detection is experimental and off by default.
+- Posture detection is a wellness nudge, not a medical device.
+
+**Roadmap** (not built yet)
 - Eyes that follow your face as you move
-- Coffee detection from the camera (cup to mouth after the cut-off)
-- macOS voice + media support
-- Battery-powered, wireless version
+- Coffee detection from the camera
+- macOS voice and media support
+- Editable world-clock cities
+- A battery-powered, wireless version
 
 ## Credits
 
-Designed and built by **Arpana** for TECHIN 511 at UW GIX.
+Designed and built by **Arpana**: concept and storyboard, UI and pixel art, firmware, companion app, enclosure CAD, 3D printing and assembly. Built for **TECHIN 511** at the University of Washington Global Innovation Exchange (GIX), Autumn 2026.
 
-Built with [GFX Library for Arduino](https://github.com/moononournation/Arduino_GFX), [MediaPipe](https://developers.google.com/mediapipe), [OpenCV](https://opencv.org/), [edge-tts](https://github.com/rany2/edge-tts), [Open-Meteo](https://open-meteo.com/) and [pyserial](https://github.com/pyserial/pyserial). On-screen fonts are bitmaps generated from Liberation Sans (SIL Open Font License 1.1).
+Built with [GFX Library for Arduino](https://github.com/moononournation/Arduino_GFX), [MediaPipe](https://developers.google.com/mediapipe), [OpenCV](https://opencv.org/), [edge-tts](https://github.com/rany2/edge-tts), [Open-Meteo](https://open-meteo.com/) and [pyserial](https://github.com/pyserial/pyserial). On-screen fonts are generated from Liberation Sans (SIL Open Font License 1.1).
 
-## License
-
-[MIT](LICENSE) © 2026 Arpana
+[Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · Licensed under [MIT](LICENSE).

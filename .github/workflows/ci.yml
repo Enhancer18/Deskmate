@@ -5,8 +5,8 @@ on:
   pull_request:
 
 jobs:
-  companion-tests:
-    name: Companion app tests
+  tests:
+    name: Tests (companion + firmware on host)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -14,9 +14,23 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements-dev.txt
-      - run: pytest -q
+      - name: Build the firmware simulator (native)
+        run: make -C simulator native
+      - run: pytest -v
 
-  firmware-build:
+  simulator-web:
+    name: Simulator (WebAssembly)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y clang lld
+      - run: make -C simulator web
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node simulator/web/smoke-test.mjs
+
+  firmware:
     name: Firmware compiles (XIAO ESP32-S3)
     runs-on: ubuntu-latest
     steps:
@@ -31,3 +45,4 @@ jobs:
             - name: GFX Library for Arduino
           sketch-paths: |
             - firmware/DESKMATE
+          enable-deltas-report: false

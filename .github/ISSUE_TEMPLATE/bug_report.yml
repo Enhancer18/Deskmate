@@ -1,0 +1,31 @@
+name: Bug report
+description: Something on the robot or in the companion app isn't working
+labels: [bug]
+body:
+  - type: dropdown
+    id: part
+    attributes:
+      label: Where is the problem?
+      options: [Firmware (robot screen / touch), Companion app (laptop), Posture / camera, Music, Voice, Weather / time, Simulator / website, Enclosure / printing]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open Work mode\n2. Tap Enable camera\n3. ..."
+  - type: textarea
+    id: log
+    attributes:
+      label: Companion console log
+      description: Paste the lines around the problem (they never contain images).
+      render: text
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Windows 11, Python 3.12, esp32 core 3.0.x, commit abc1234"
