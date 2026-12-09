@@ -263,6 +263,8 @@ Full details: [docs/PRIVACY.md](docs/PRIVACY.md).
 - World-clock cities are compiled into the firmware.
 - Before the first time sync, the clock shows only `:` because the clock font contains digits and a colon only.
 - The *Auto-start breaks* setting is stored but not yet used: breaks always start 10 s after a focus round ends.
+- The Custom focus screen's break length isn't applied yet; Custom breaks are focus ÷ 5.
+- *Do not disturb* is in the Wellness list but sits below the last reachable row, so it can't be toggled on the device yet.
 - Phone-use detection is experimental and off by default.
 - Posture detection is a wellness nudge, not a medical device.
 

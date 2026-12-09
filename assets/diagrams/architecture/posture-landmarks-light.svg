@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="t d"><title id="t">Posture landmarks and metrics</title><desc id="d">Upper body from the webcam's point of view with MediaPipe landmarks: nose, left and right shoulders, left and right ears and the shoulder midpoint. Annotated metrics: sw shoulder distance over frame width; hr vertical distance from the shoulder midpoint up to the nose divided by shoulder distance; tilt shoulder-line angle; off sideways nose offset divided by shoulder distance; ht ear-line angle; cx and cy the shoulder midpoint as a fraction of the frame.</desc><defs><marker id="a-sage" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2E7A62"/></marker><marker id="a-lav" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5A57AE"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A5E1E"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#AE4A42"/></marker><marker id="a-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7682"/></marker><marker id="a-text2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56626E"/></marker></defs><rect width="960" height="560" rx="18" fill="#FBFAF7"/>
+<text x="28.0" y="44.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#18202A" text-anchor="start">Landmarks → metrics</text>
+<text x="28.0" y="68.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#56626E" text-anchor="start">From landmarks_to_metrics(): lengths are divided by the shoulder distance, so distance to the camera cancels out.</text>
+<rect x="28.0" y="92.0" width="470.0" height="440.0" rx="14" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="42.0" y="114.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">camera frame (w × h)</text>
+<path d="M90.0 532 C 84.0 452.0, 100.0 404.0, 130.0 402.0 C 170.0 398.0, 222 344, 232 300" fill="none" stroke="#56626E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M402.0 532 C 406.0 400.0, 390.0 352.0, 360.0 350.0 C 320.0 346.0, 304 330, 300 296" fill="none" stroke="#56626E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="262.0" cy="222.0" rx="56" ry="68" transform="rotate(12 262.0 222.0)" fill="none" stroke="#56626E" stroke-width="2"/>
+<line x1="130.0" y1="412.0" x2="360.0" y2="360.0" stroke="#2E7A62" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="130.0" y1="452.0" x2="360.0" y2="400.0" stroke="#2E7A62" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-sage)" marker-start="url(#a-sage)"/>
+<text x="245.0" y="452.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#2E7A62" text-anchor="middle">sw</text>
+<line x1="130.0" y1="412.0" x2="250.0" y2="412.0" stroke="#9A5E1E" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M260.0 412.0 A130 130 0 0 0 256.8 383.3" fill="none" stroke="#9A5E1E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="270.0" y="414.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#9A5E1E" text-anchor="start">tilt</text>
+<line x1="245.0" y1="386.0" x2="245.0" y2="252.0" stroke="#5A57AE" stroke-width="2.2" stroke-linecap="round" marker-end="url(#a-lav)"/>
+<line x1="221.0" y1="252.0" x2="297.0" y2="252.0" stroke="#5A57AE" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="235.0" y="339.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#5A57AE" text-anchor="end">hr</text>
+<line x1="283.0" y1="252.0" x2="283.0" y2="318.0" stroke="#9A5E1E" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="245.0" y1="312.0" x2="283.0" y2="312.0" stroke="#9A5E1E" stroke-width="2" stroke-linecap="round" marker-end="url(#a-amber)"/>
+<text x="291.0" y="316.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#9A5E1E" text-anchor="start">off</text>
+<line x1="181.8" y1="206.0" x2="377.9" y2="249.2" stroke="#5A57AE" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="318.0" y1="236.0" x2="418.0" y2="236.0" stroke="#5A57AE" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M404.0 236.0 A86 86 0 0 1 402.0 254.5" fill="none" stroke="#5A57AE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="412.0" y="252.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#5A57AE" text-anchor="start">ht</text>
+<line x1="28.0" y1="386.0" x2="96.0" y2="386.0" stroke="#56626E" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 5"/>
+<line x1="245.0" y1="532.0" x2="245.0" y2="430.0" stroke="#56626E" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="38.0" y="379.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#56626E" text-anchor="start">cy</text>
+<text x="253.0" y="520.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#56626E" text-anchor="start">cx</text>
+<circle cx="283.0" cy="252.0" r="6.0" fill="#5A57AE" stroke="#F2F3F6" stroke-width="2.5"/>
+<circle cx="209.0" cy="212.0" r="6.0" fill="#5A57AE" stroke="#F2F3F6" stroke-width="2.5"/>
+<circle cx="318.0" cy="236.0" r="6.0" fill="#5A57AE" stroke="#F2F3F6" stroke-width="2.5"/>
+<circle cx="130.0" cy="412.0" r="6.0" fill="#2E7A62" stroke="#F2F3F6" stroke-width="2.5"/>
+<circle cx="360.0" cy="360.0" r="6.0" fill="#2E7A62" stroke="#F2F3F6" stroke-width="2.5"/>
+<circle cx="245.0" cy="386.0" r="6.0" fill="#2E7A62" stroke="#F2F3F6" stroke-width="2.5"/>
+<line x1="283.0" y1="252.0" x2="406.0" y2="156.0" stroke="#56626E" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+<text x="410.0" y="160.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">nose · 0</text>
+<line x1="318.0" y1="236.0" x2="406.0" y2="182.0" stroke="#56626E" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+<text x="410.0" y="186.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">ears · 7, 8</text>
+<line x1="360.0" y1="360.0" x2="376.0" y2="326.0" stroke="#56626E" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+<text x="380.0" y="330.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">shoulders · 11, 12</text>
+<line x1="245.0" y1="386.0" x2="116.0" y2="368.0" stroke="#56626E" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+<text x="120.0" y="372.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">midpoint</text>
+<rect x="518.0" y="92.0" width="414.0" height="56.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="534.0" y="116.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#2E7A62" text-anchor="start">sw</text>
+<text x="612.0" y="116.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#18202A" text-anchor="start">shoulder distance ÷ frame width</text>
+<text x="612.0" y="136.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">grows when you lean in</text>
+<rect x="518.0" y="156.0" width="414.0" height="56.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="534.0" y="180.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#5A57AE" text-anchor="start">hr</text>
+<text x="612.0" y="180.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#18202A" text-anchor="start">(midpoint.y − nose.y) ÷ shoulder distance</text>
+<text x="612.0" y="200.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">drops when you slouch</text>
+<rect x="518.0" y="220.0" width="414.0" height="56.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="534.0" y="244.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#9A5E1E" text-anchor="start">tilt</text>
+<text x="612.0" y="244.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#18202A" text-anchor="start">angle of the shoulder line (°)</text>
+<text x="612.0" y="264.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">measured left → right in the image</text>
+<rect x="518.0" y="284.0" width="414.0" height="56.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="534.0" y="308.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#9A5E1E" text-anchor="start">off</text>
+<text x="612.0" y="308.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#18202A" text-anchor="start">(nose.x − midpoint.x) ÷ shoulder distance</text>
+<text x="612.0" y="328.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">sideways lean</text>
+<rect x="518.0" y="348.0" width="414.0" height="56.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="534.0" y="372.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#5A57AE" text-anchor="start">ht</text>
+<text x="612.0" y="372.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#18202A" text-anchor="start">angle of the ear line (°)</text>
+<text x="612.0" y="392.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">only if both ears are visible</text>
+<rect x="518.0" y="412.0" width="414.0" height="56.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="534.0" y="436.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#6B7682" text-anchor="start">cx · cy</text>
+<text x="612.0" y="436.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#18202A" text-anchor="start">midpoint ÷ frame width · height</text>
+<text x="612.0" y="456.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start">detects a moved camera</text>
+<text x="518.0" y="492.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start" font-style="italic">A frame is rejected (None) if the nose or either shoulder has</text>
+<text x="518.0" y="509.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start" font-style="italic">visibility &lt; 0.5, or the shoulders span &lt; 6% of the frame width.</text>
+<text x="518.0" y="526.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#56626E" text-anchor="start" font-style="italic">wd (wrist-to-nose) is used only by the phone heuristic.</text>
+</svg>

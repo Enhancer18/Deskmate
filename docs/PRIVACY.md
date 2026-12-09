@@ -20,7 +20,7 @@ Only these words reach the robot: `CAM:*`, `CAL:*`, `PS:*` and (if enabled) `PH:
 
 | Service | Data sent | When |
 |---|---|---|
-| Open-Meteo geocoding | the city name you set | once per city (then cached) |
+| Open-Meteo geocoding | the city name you set | each time the app starts (result cached as an offline fallback) |
 | Open-Meteo forecast | latitude and longitude | every 15 min |
 | Microsoft Edge TTS (via `edge-tts`) | the reminder sentence | first time each phrase is spoken (then cached as MP3 in your temp folder) |
 | Google MediaPipe model storage | — (download only) | once, for the pose model |

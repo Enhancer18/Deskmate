@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d"><title id="t">Temporal decision logic</title><desc id="d">Timeline over 200 seconds: a 20 second deviation does not alert; a sustained deviation starting at 50 s is reset by sudden movement at 70 s, restarts at 71 s, triggers PS:bad at 116 s (45 s hold), repeats at most every 60 s (176 s), and after posture returns at 185 s PS:ok is sent after 4 s of good posture.</desc><defs><marker id="a-sage" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2E7A62"/></marker><marker id="a-lav" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5A57AE"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A5E1E"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#AE4A42"/></marker><marker id="a-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7682"/></marker><marker id="a-text2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56626E"/></marker></defs><rect width="960" height="420" rx="18" fill="#FBFAF7"/>
+<text x="28.0" y="44.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#18202A" text-anchor="start">Time, not frames</text>
+<text x="28.0" y="68.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#56626E" text-anchor="start">HOLD_SECONDS 45 · GOOD_RECOVER_SECONDS 4 · REPEAT_SECONDS 60 · motion gate restarts the timer.</text>
+<line x1="120.0" y1="100.0" x2="120.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="120.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">0s</text>
+<line x1="200.0" y1="100.0" x2="200.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="200.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">20s</text>
+<line x1="280.0" y1="100.0" x2="280.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="280.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">40s</text>
+<line x1="360.0" y1="100.0" x2="360.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="360.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">60s</text>
+<line x1="440.0" y1="100.0" x2="440.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="440.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">80s</text>
+<line x1="520.0" y1="100.0" x2="520.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="520.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">100s</text>
+<line x1="600.0" y1="100.0" x2="600.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="600.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">120s</text>
+<line x1="680.0" y1="100.0" x2="680.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="680.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">140s</text>
+<line x1="760.0" y1="100.0" x2="760.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="760.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">160s</text>
+<line x1="840.0" y1="100.0" x2="840.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="840.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">180s</text>
+<line x1="920.0" y1="100.0" x2="920.0" y2="330.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="920.0" y="348.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">200s</text>
+<text x="28.0" y="126.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#56626E" text-anchor="start">Posture</text>
+<rect x="120.0" y="110.0" width="78.0" height="26.0" rx="6" fill="#DDEFE6" stroke="none" stroke-width="1"/>
+<rect x="200.0" y="110.0" width="78.0" height="26.0" rx="6" fill="#9A5E1E" stroke="none" stroke-width="1" opacity="0.85"/>
+<rect x="280.0" y="110.0" width="38.0" height="26.0" rx="6" fill="#DDEFE6" stroke="none" stroke-width="1"/>
+<rect x="320.0" y="110.0" width="538.0" height="26.0" rx="6" fill="#9A5E1E" stroke="none" stroke-width="1" opacity="0.85"/>
+<rect x="860.0" y="110.0" width="58.0" height="26.0" rx="6" fill="#DDEFE6" stroke="none" stroke-width="1"/>
+<text x="240.0" y="128.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">brief</text>
+<text x="592.0" y="128.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">sustained deviation</text>
+<text x="28.0" y="176.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#56626E" text-anchor="start">Hold timer</text>
+<rect x="200.0" y="164.0" width="80.0" height="18.0" rx="5" fill="#E6E5F8" stroke="#5A57AE" stroke-width="1"/>
+<text x="240.0" y="177.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#5A57AE" text-anchor="middle">20 s &lt; 45 s</text>
+<rect x="320.0" y="164.0" width="80.0" height="18.0" rx="5" fill="#E6E5F8" stroke="#5A57AE" stroke-width="1"/>
+<rect x="404.0" y="164.0" width="180.0" height="18.0" rx="5" fill="#E6E5F8" stroke="#5A57AE" stroke-width="1"/>
+<text x="494.0" y="177.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#5A57AE" text-anchor="middle">45 s</text>
+<line x1="296.0" y1="160.0" x2="296.0" y2="186.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round"/>
+<text x="300.0" y="200.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#56626E" text-anchor="start">4 s good → cleared, no alert</text>
+<line x1="400.0" y1="152.0" x2="400.0" y2="196.0" stroke="#AE4A42" stroke-width="2" stroke-linecap="round"/>
+<text x="400.0" y="216.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#AE4A42" text-anchor="middle">sudden movement</text>
+<text x="400.0" y="230.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#AE4A42" text-anchor="middle">timer restarts</text>
+<text x="28.0" y="276.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#56626E" text-anchor="start">Serial</text>
+<line x1="584.0" y1="250.0" x2="584.0" y2="266.0" stroke="#9A5E1E" stroke-width="2" stroke-linecap="round"/>
+<rect x="554.0" y="268.0" width="60.3" height="22.0" rx="11.0" fill="#9A5E1E" stroke="none" stroke-width="1"/>
+<text x="584.1" y="283.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">PS:bad</text>
+<line x1="824.0" y1="250.0" x2="824.0" y2="266.0" stroke="#9A5E1E" stroke-width="2" stroke-linecap="round"/>
+<rect x="764.0" y="268.0" width="60.3" height="22.0" rx="11.0" fill="#9A5E1E" stroke="none" stroke-width="1"/>
+<text x="794.1" y="283.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">PS:bad</text>
+<line x1="876.0" y1="250.0" x2="876.0" y2="266.0" stroke="#2E7A62" stroke-width="2" stroke-linecap="round"/>
+<rect x="876.0" y="268.0" width="53.9" height="22.0" rx="11.0" fill="#2E7A62" stroke="none" stroke-width="1"/>
+<text x="903.0" y="283.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">PS:ok</text>
+<line x1="584.0" y1="300.0" x2="824.0" y2="300.0" stroke="#9A5E1E" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-amber)" marker-start="url(#a-amber)"/>
+<text x="704.0" y="318.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#9A5E1E" text-anchor="middle">≥ 60 s apart</text>
+<line x1="860.0" y1="300.0" x2="876.0" y2="300.0" stroke="#2E7A62" stroke-width="1.4" stroke-linecap="round"/>
+<text x="868.0" y="318.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2E7A62" text-anchor="middle">4 s</text>
+<text x="28.0" y="396.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#56626E" text-anchor="start" font-style="italic">Illustrative scenario (not recorded data). PS:ok is only sent if a PS:bad was raised. Times match the configured constants.</text>
+</svg>

@@ -170,3 +170,42 @@ s = Sim(DAY, (9.0, 61, 1, 11, 6))
 gif(s.record(3000, every=100), "home-rain", 100)
 s = Sim(DAY, (-1.0, 71, 1, 1, -4))
 gif(s.record(3000, every=100), "home-snow", 100)
+
+# ---------- extra screens used by docs/ARCHITECTURE.md
+def scroll_list(sim, y0=175, y1=75, times=4):
+    for _ in range(times):
+        sim.L.dm_touch(1, 120, y0)
+        sim.run(30)
+        for y in range(y0, y1, -8):
+            sim.L.dm_touch(1, 120, y)
+            sim.run(15)
+        sim.L.dm_touch(0, 120, y1)
+        sim.run(600)
+
+
+s = Sim(DEMO_LOCAL)
+s.tap(*TAP["more"])
+s.tap(*TAP["tile_work"])
+s.tap(*TAP["no_cam"])
+s.run(400)
+save(s, "work-no-camera")
+s.tap(*TAP["work_cam"])
+save(s, "work-details")
+
+s = Sim(DEMO_LOCAL)
+s.tap(*TAP["more"])
+s.tap(*TAP["tile_lock"])
+scroll_list(s)
+s.run(1500)
+save(s, "lockin-menu-scrolled")
+s.tap(120, 155)                           # Custom row
+save(s, "lockin-custom-detail")
+s.tap(*TAP["lock_start"])
+save(s, "lockin-custom")
+for _ in range(5):
+    s.tap(188, 132)                       # break + (5 -> 10 min)
+s.run(300)
+save(s, "lockin-custom-break10")
+s.tap(120, 172)                           # Start
+s.until("EVT:focus_done")
+save(s, "lockin-celebration")

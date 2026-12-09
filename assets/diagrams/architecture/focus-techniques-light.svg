@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="t d"><title id="t">Lock-In focus techniques</title><desc id="d">Proportional bars: Pomodoro 25 focus 5 break (long break 15 after 4 rounds), Deep Work 50/10, Extended Focus 90/20, 52/17, Quick Start 5/1, Flowtime open-ended with break equal to focus divided by 5 clamped 5 to 30, Custom focus 5 to 120 minutes with break equal to focus divided by 5 (minimum 1).</desc><defs><marker id="a-sage" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2E7A62"/></marker><marker id="a-lav" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5A57AE"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A5E1E"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#AE4A42"/></marker><marker id="a-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7682"/></marker><marker id="a-text2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56626E"/></marker></defs><rect width="960" height="520" rx="18" fill="#FBFAF7"/>
+<text x="28.0" y="44.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#18202A" text-anchor="start">Focus techniques</text>
+<text x="28.0" y="68.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#56626E" text-anchor="start">Bars to scale (minutes). Data from the TECH[] table and lockBreakMinutes().</text>
+<rect x="560.0" y="34.0" width="12.0" height="12.0" rx="3" fill="#5A57AE" stroke="none" stroke-width="1"/>
+<text x="578.0" y="45.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#56626E" text-anchor="start">focus</text>
+<rect x="640.0" y="34.0" width="12.0" height="12.0" rx="3" fill="#2E7A62" stroke="none" stroke-width="1"/>
+<text x="658.0" y="45.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#56626E" text-anchor="start">break</text>
+<rect x="716.0" y="34.0" width="12.0" height="12.0" rx="3" fill="#9A5E1E" stroke="none" stroke-width="1"/>
+<text x="734.0" y="45.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#56626E" text-anchor="start">long break</text>
+<line x1="200.0" y1="96.0" x2="200.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="200.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">0</text>
+<line x1="293.0" y1="96.0" x2="293.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="293.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">15</text>
+<line x1="386.0" y1="96.0" x2="386.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="386.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">30</text>
+<line x1="479.0" y1="96.0" x2="479.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="479.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">45</text>
+<line x1="572.0" y1="96.0" x2="572.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="572.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">60</text>
+<line x1="665.0" y1="96.0" x2="665.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="665.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">75</text>
+<line x1="758.0" y1="96.0" x2="758.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="758.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">90</text>
+<line x1="851.0" y1="96.0" x2="851.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="851.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">105</text>
+<line x1="944.0" y1="96.0" x2="944.0" y2="432.0" stroke="#E1E4EA" stroke-width="1" stroke-linecap="round"/>
+<text x="944.0" y="450.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#56626E" text-anchor="middle">120</text>
+<text x="28.0" y="124.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#18202A" text-anchor="start">Pomodoro</text>
+<rect x="200.0" y="110.0" width="155.0" height="20.0" rx="5" fill="#5A57AE" stroke="none" stroke-width="1"/>
+<rect x="358.0" y="110.0" width="31.0" height="20.0" rx="5" fill="#2E7A62" stroke="none" stroke-width="1"/>
+<text x="208.0" y="124.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">25</text>
+<text x="396.0" y="124.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#56626E" text-anchor="start">5  ·  4 rounds, then a 15 min long break</text>
+<text x="28.0" y="170.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#18202A" text-anchor="start">Deep Work</text>
+<rect x="200.0" y="156.0" width="310.0" height="20.0" rx="5" fill="#5A57AE" stroke="none" stroke-width="1"/>
+<rect x="513.0" y="156.0" width="62.0" height="20.0" rx="5" fill="#2E7A62" stroke="none" stroke-width="1"/>
+<text x="208.0" y="170.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">50</text>
+<text x="582.0" y="170.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#56626E" text-anchor="start">10</text>
+<text x="28.0" y="216.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#18202A" text-anchor="start">Extended Focus</text>
+<rect x="200.0" y="202.0" width="558.0" height="20.0" rx="5" fill="#5A57AE" stroke="none" stroke-width="1"/>
+<rect x="761.0" y="202.0" width="124.0" height="20.0" rx="5" fill="#2E7A62" stroke="none" stroke-width="1"/>
+<text x="208.0" y="216.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">90</text>
+<text x="892.0" y="216.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#56626E" text-anchor="start">20</text>
+<text x="28.0" y="262.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#18202A" text-anchor="start">52/17</text>
+<rect x="200.0" y="248.0" width="322.4" height="20.0" rx="5" fill="#5A57AE" stroke="none" stroke-width="1"/>
+<rect x="525.4" y="248.0" width="105.4" height="20.0" rx="5" fill="#2E7A62" stroke="none" stroke-width="1"/>
+<text x="208.0" y="262.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">52</text>
+<text x="637.8" y="262.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#56626E" text-anchor="start">17</text>
+<text x="28.0" y="308.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#18202A" text-anchor="start">Quick Start</text>
+<rect x="200.0" y="294.0" width="31.0" height="20.0" rx="5" fill="#5A57AE" stroke="none" stroke-width="1"/>
+<rect x="234.0" y="294.0" width="6.2" height="20.0" rx="5" fill="#2E7A62" stroke="none" stroke-width="1"/>
+<text x="208.0" y="308.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">5</text>
+<text x="247.2" y="308.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#56626E" text-anchor="start">1</text>
+<text x="28.0" y="354.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#18202A" text-anchor="start">Flowtime</text>
+<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#5A57AE"/><stop offset="1" stop-color="#5A57AE" stop-opacity="0"/></linearGradient></defs>
+<rect x="200" y="340" width="372.0" height="20" rx="5" fill="url(#fade)"/>
+<text x="208.0" y="354.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">no timer</text>
+<text x="582.0" y="354.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#56626E" text-anchor="start">“Take a break” ends focus · break = focus ÷ 5, 5–30 min</text>
+<text x="28.0" y="400.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#18202A" text-anchor="start">Custom</text>
+<rect x="231.0" y="386.0" width="713.0" height="20.0" rx="5" fill="#5A57AE" stroke="#5A57AE" stroke-width="1" stroke-dasharray="4 4" opacity="0.35"/>
+<rect x="200.0" y="386.0" width="31.0" height="20.0" rx="5" fill="#5A57AE" stroke="none" stroke-width="1"/>
+<text x="240.0" y="400.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#18202A" text-anchor="start">focus 5–120 min (± 5) · break = focus ÷ 5, at least 1 *</text>
+<text x="28.0" y="496.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9A5E1E" text-anchor="start" font-style="italic">* The Custom screen also lets you set a break length (1–30 min), but the current firmware does not use it; see the note below.</text>
+</svg>

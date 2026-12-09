@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="960" height="190" role="img" aria-labelledby="t d"><title id="t">Reminder priority order</title><desc id="d">When several reminders are due at once: coffee, water, posture, eyes, stretch, move, sit, phone. A 6 second gap separates overlays.</desc><defs><marker id="a-sage" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2E7A62"/></marker><marker id="a-lav" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5A57AE"/></marker><marker id="a-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A5E1E"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#AE4A42"/></marker><marker id="a-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7682"/></marker><marker id="a-text2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56626E"/></marker></defs><rect width="960" height="190" rx="18" fill="#FBFAF7"/>
+<text x="28.0" y="44.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#18202A" text-anchor="start">Priority when several are due</text>
+<text x="28.0" y="68.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#56626E" text-anchor="start">PRIO[] in the firmware · one overlay at a time · 6 s gap between them.</text>
+<rect x="28.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="42.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#9A5E1E" text-anchor="start">1</text>
+<text x="42.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Coffee</text>
+<line x1="124.0" y1="126.0" x2="138.0" y2="126.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-text2)"/>
+<rect x="142.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="156.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#9A5E1E" text-anchor="start">2</text>
+<text x="156.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Water</text>
+<line x1="238.0" y1="126.0" x2="252.0" y2="126.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-text2)"/>
+<rect x="256.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="270.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#9A5E1E" text-anchor="start">3</text>
+<text x="270.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Posture</text>
+<line x1="352.0" y1="126.0" x2="366.0" y2="126.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-text2)"/>
+<rect x="370.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="384.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#5A57AE" text-anchor="start">4</text>
+<text x="384.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Eyes</text>
+<line x1="466.0" y1="126.0" x2="480.0" y2="126.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-text2)"/>
+<rect x="484.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="498.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#2E7A62" text-anchor="start">5</text>
+<text x="498.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Stretch</text>
+<line x1="580.0" y1="126.0" x2="594.0" y2="126.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-text2)"/>
+<rect x="598.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="612.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#2E7A62" text-anchor="start">6</text>
+<text x="612.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Move</text>
+<line x1="694.0" y1="126.0" x2="708.0" y2="126.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-text2)"/>
+<rect x="712.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="726.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#2E7A62" text-anchor="start">7</text>
+<text x="726.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Sit</text>
+<line x1="808.0" y1="126.0" x2="822.0" y2="126.0" stroke="#56626E" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-text2)"/>
+<rect x="826.0" y="100.0" width="92.0" height="52.0" rx="12" fill="#F2F3F6" stroke="#E1E4EA" stroke-width="1"/>
+<text x="840.0" y="122.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#6B7682" text-anchor="start">8</text>
+<text x="840.0" y="142.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18202A" text-anchor="start">Phone</text>
+</svg>
