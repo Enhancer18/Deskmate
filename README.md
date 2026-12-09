@@ -140,31 +140,12 @@ Details and thresholds: [docs/ARCHITECTURE.md#posture-engine](docs/ARCHITECTURE.
 
 ## How it works
 
-DeskMate is two programs talking over the USB-C cable: the **robot is the face**, the **laptop is the brain**.
-
-```mermaid
-flowchart LR
-  subgraph L["Laptop · companion/deskmate.py"]
-    direction TB
-    CAM["Webcam → pose → posture engine"]
-    TTS["Neural voice (edge-tts)"]
-    WX["Weather (Open-Meteo)"]
-    MED["Windows media session"]
-    CLK["Clock + time zone"]
-  end
-  subgraph R["DeskMate · firmware/DESKMATE"]
-    direction TB
-    UI["Pixel-pet UI · 240×240 canvas"]
-    SCH["Reminder + focus scheduler"]
-    TCH["Touch: taps & swipes"]
-  end
-  CAM -- "CAL / PS" --> UI
-  WX -- "W:" --> UI
-  CLK -- "EPOCH / TZ" --> UI
-  MED -- "MUS / MT" --> UI
-  SCH -- "EVT:say" --> TTS
-  TCH -- "EVT:mode / media / cam / ack" --> L
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/architecture-dark.svg">
+    <img src="assets/diagrams/architecture-light.svg" width="100%" alt="DeskMate system architecture. Left: the laptop companion app in Python, with a weather service (Open-Meteo), posture intelligence (webcam, pose estimation, posture engine), media integration (Windows media session), time synchronization and neural voice synthesis. Middle: one USB serial link at 115200 baud. Laptop to DeskMate it carries W (weather), CAM (camera state), CAL (calibration), PS (posture state), MUS and MT (music state and title), and EPOCH and TZ (time sync). DeskMate to laptop it carries EVT:say (voice requests), EVT:mode, EVT:media, EVT:cam and EVT:ack. Right: the DeskMate ESP32-S3 firmware with the pixel-pet UI on a 240 by 240 canvas, the reminder and focus scheduler, and touch interaction.">
+  </picture>
+</p>
 
 | | Firmware (ESP32-S3) | Companion (laptop) |
 |---|---|---|

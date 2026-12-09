@@ -13,6 +13,7 @@ All notable changes to DeskMate. The format follows [Keep a Changelog](https://k
 
 ### Changed
 - README reorganised; images moved to `assets/`.
+- "How it works" uses a new light/dark architecture infographic (`assets/diagrams/`); the Mermaid version moved to `docs/ARCHITECTURE.md`.
 
 ### Removed
 - A photo that showed a private room in the background.
