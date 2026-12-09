@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# DESKMATE runtime files (kept in ~/.deskmate, but just in case)
+cache.json
+*.task
+
+# Arduino / editors
+build/
+*.bin
+*.elf
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large media: host the demo video on YouTube or a GitHub Release instead
+*.mp4
+*.mov

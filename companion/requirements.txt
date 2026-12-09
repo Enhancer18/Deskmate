@@ -1,0 +1,14 @@
+# DESKMATE companion app (tested on Windows; Python 3.10+)
+pyserial>=3.5                 # USB link to the robot
+edge-tts>=6.1                 # neural voice (falls back to the built-in Windows voice if offline)
+opencv-python>=4.8            # webcam (posture check in Work mode)
+
+# Accurate posture via pose landmarks. Without it the app falls back to OpenCV face detection.
+mediapipe>=0.10.9; python_version < "3.13"
+
+# Music mode: read/control the Windows media session (Spotify, YouTube Music, ...)
+winsdk>=1.0.0b10; sys_platform == "win32" and python_version < "3.13"
+winrt-runtime; sys_platform == "win32" and python_version >= "3.13"
+winrt-Windows.Media.Control; sys_platform == "win32" and python_version >= "3.13"
+winrt-Windows.Foundation; sys_platform == "win32" and python_version >= "3.13"
+winrt-Windows.Foundation.Collections; sys_platform == "win32" and python_version >= "3.13"
